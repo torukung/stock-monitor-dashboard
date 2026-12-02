@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-01 02:46 UTC",
+    "generated": "2026-12-02 11:01 UTC",
     "alert_threshold": 4.0,
     "errors": []
   },
@@ -8,8 +8,8 @@
     {
       "ticker": "PLAT",
       "symbol": "PLAT.BK",
-      "last": 1.53,
-      "date": "2026-11-30",
+      "last": 1.61,
+      "date": "2026-12-02",
       "score": 4.0,
       "tape": 4.0,
       "info": 0.0,
@@ -23,7 +23,7 @@
       },
       "notes": [
         "leak 3.5x on 2026-11-13 (price pinned)",
-        "20d drift +18%, -1% off high",
+        "20d drift +26%, 0% off high",
         "OBV rising"
       ]
     },
@@ -31,7 +31,7 @@
       "ticker": "SALEE",
       "symbol": "SALEE.BK",
       "last": 0.51,
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "score": 2.5,
       "tape": 2.5,
       "info": 0.0,
@@ -50,28 +50,28 @@
     {
       "ticker": "MGC",
       "symbol": "MGC.BK",
-      "last": 5.94,
-      "date": "2026-11-30",
+      "last": 6.2,
+      "date": "2026-12-02",
       "score": 2.5,
       "tape": 2.5,
       "info": 0.0,
       "alert": false,
       "private_channel_flag": false,
-      "ignition": "+7.2% on 3.3x vol TODAY",
+      "ignition": null,
       "components": {
         "A1_burst": 1.0,
         "A2_crescendo": 1.5
       },
       "notes": [
         "burst 3.7x on 2026-11-30",
-        "5d vol 1.48x avg20, rising"
+        "5d vol 1.92x avg20, rising"
       ]
     },
     {
       "ticker": "TPIPP",
       "symbol": "TPIPP.BK",
-      "last": 1.31,
-      "date": "2026-11-30",
+      "last": 1.38,
+      "date": "2026-12-02",
       "score": 1.5,
       "tape": 1.5,
       "info": 0.0,
@@ -85,15 +85,15 @@
       },
       "notes": [
         "burst 5.5x on 2026-11-30",
-        "5d vol 1.73x avg20, rising",
+        "5d vol 2.19x avg20, rising",
         "OBV falling (veto-weight)"
       ]
     },
     {
-      "ticker": "STPI",
-      "symbol": "STPI.BK",
-      "last": 4.38,
-      "date": "2026-11-30",
+      "ticker": "LTS",
+      "symbol": "LTS.BK",
+      "last": 1.48,
+      "date": "2026-12-02",
       "score": 1.0,
       "tape": 1.0,
       "info": 0.0,
@@ -101,19 +101,17 @@
       "private_channel_flag": false,
       "ignition": null,
       "components": {
-        "A1_leak": 2.0,
-        "A5_obv_down": -1.0
+        "A1_burst": 1.0
       },
       "notes": [
-        "leak 4.4x on 2026-11-04 (price pinned)",
-        "OBV falling (veto-weight)"
+        "burst 10.1x on 2026-11-11"
       ]
     },
     {
       "ticker": "S",
       "symbol": "S.BK",
       "last": 0.52,
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "score": 1.0,
       "tape": 1.0,
       "info": 0.0,
@@ -132,8 +130,8 @@
     {
       "ticker": "CAZ",
       "symbol": "CAZ.BK",
-      "last": 1.98,
-      "date": "2026-11-30",
+      "last": 2.02,
+      "date": "2026-12-02",
       "score": 1.0,
       "tape": 1.0,
       "info": 0.0,
@@ -148,30 +146,28 @@
       ]
     },
     {
-      "ticker": "LTS",
-      "symbol": "LTS.BK",
-      "last": 1.49,
-      "date": "2026-11-30",
-      "score": 0.0,
-      "tape": 0.0,
+      "ticker": "TPIPL",
+      "symbol": "TPIPL.BK",
+      "last": 0.79,
+      "date": "2026-12-02",
+      "score": -1.0,
+      "tape": -1.0,
       "info": 0.0,
       "alert": false,
       "private_channel_flag": false,
       "ignition": null,
       "components": {
-        "A1_burst": 1.0,
         "A5_obv_down": -1.0
       },
       "notes": [
-        "burst 10.1x on 2026-11-11",
         "OBV falling (veto-weight)"
       ]
     },
     {
-      "ticker": "TPIPL",
-      "symbol": "TPIPL.BK",
-      "last": 0.79,
-      "date": "2026-11-30",
+      "ticker": "STPI",
+      "symbol": "STPI.BK",
+      "last": 4.24,
+      "date": "2026-12-02",
       "score": -1.0,
       "tape": -1.0,
       "info": 0.0,
@@ -189,7 +185,7 @@
       "ticker": "EPG",
       "symbol": "EPG.BK",
       "last": 5.3,
-      "date": "2026-11-30",
+      "date": "2026-12-02",
       "score": -1.0,
       "tape": -1.0,
       "info": 0.0,
