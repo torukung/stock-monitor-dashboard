@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-12 05:59 UTC",
+    "generated": "2026-12-14 12:40 UTC",
     "alert_threshold": 4.0,
     "errors": []
   },
@@ -9,7 +9,7 @@
       "ticker": "PLAT",
       "symbol": "PLAT.BK",
       "last": 1.7,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "score": 4.0,
       "tape": 4.0,
       "info": 0.0,
@@ -23,15 +23,15 @@
       },
       "notes": [
         "leak 3.5x on 2026-11-13 (price pinned)",
-        "20d drift +31%, -2% off high",
+        "20d drift +30%, -2% off high",
         "OBV rising"
       ]
     },
     {
       "ticker": "LTS",
       "symbol": "LTS.BK",
-      "last": 1.74,
-      "date": "2026-12-11",
+      "last": 1.78,
+      "date": "2026-12-14",
       "score": 2.5,
       "tape": 2.5,
       "info": 0.0,
@@ -45,73 +45,55 @@
       },
       "notes": [
         "leak 5.1x on 2026-12-08 (price pinned)",
-        "5d vol 2.86x avg20, rising",
+        "5d vol 2.92x avg20, rising",
         "OBV falling (veto-weight)"
       ]
     },
     {
       "ticker": "SALEE",
       "symbol": "SALEE.BK",
-      "last": 0.49,
-      "date": "2026-12-11",
-      "score": 2.0,
-      "tape": 2.0,
+      "last": 0.5,
+      "date": "2026-12-14",
+      "score": 1.5,
+      "tape": 1.5,
       "info": 0.0,
       "alert": false,
       "private_channel_flag": false,
       "ignition": null,
       "components": {
-        "A1_leak": 2.0,
         "A3_squeeze": 1.0,
-        "A5_obv_down": -1.0
+        "A5_obv_up": 0.5
       },
       "notes": [
-        "leak 4.2x on 2026-11-12 (price pinned)",
-        "ATR 3.5% <= 25th pct (3.9%)",
-        "OBV falling (veto-weight)"
-      ]
-    },
-    {
-      "ticker": "TPIPP",
-      "symbol": "TPIPP.BK",
-      "last": 1.41,
-      "date": "2026-12-11",
-      "score": 1.0,
-      "tape": 1.0,
-      "info": 0.0,
-      "alert": false,
-      "private_channel_flag": false,
-      "ignition": null,
-      "components": {
-        "A1_burst": 1.0
-      },
-      "notes": [
-        "burst 5.5x on 2026-11-30"
+        "ATR 3.1% <= 25th pct (3.9%)",
+        "OBV rising"
       ]
     },
     {
       "ticker": "MGC",
       "symbol": "MGC.BK",
-      "last": 6.0,
-      "date": "2026-12-11",
-      "score": 1.0,
-      "tape": 1.0,
+      "last": 6.42,
+      "date": "2026-12-14",
+      "score": 1.5,
+      "tape": 1.5,
       "info": 0.0,
       "alert": false,
       "private_channel_flag": false,
-      "ignition": null,
+      "ignition": "+7.0% on 3.5x vol TODAY",
       "components": {
-        "A1_burst": 1.0
+        "A1_burst": 1.0,
+        "A5_obv_up": 0.5
       },
       "notes": [
-        "burst 3.7x on 2026-11-30"
+        "burst 4.1x on 2026-12-14",
+        "OBV rising"
       ]
     },
     {
       "ticker": "TPIPL",
       "symbol": "TPIPL.BK",
       "last": 0.78,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "score": 0.5,
       "tape": 0.5,
       "info": 0.0,
@@ -123,7 +105,27 @@
         "A5_obv_down": -1.0
       },
       "notes": [
-        "5d vol 1.51x avg20, rising",
+        "5d vol 1.38x avg20, rising",
+        "OBV falling (veto-weight)"
+      ]
+    },
+    {
+      "ticker": "TPIPP",
+      "symbol": "TPIPP.BK",
+      "last": 1.4,
+      "date": "2026-12-14",
+      "score": 0.0,
+      "tape": 0.0,
+      "info": 0.0,
+      "alert": false,
+      "private_channel_flag": false,
+      "ignition": null,
+      "components": {
+        "A1_burst": 1.0,
+        "A5_obv_down": -1.0
+      },
+      "notes": [
+        "burst 5.5x on 2026-11-30",
         "OBV falling (veto-weight)"
       ]
     },
@@ -131,7 +133,7 @@
       "ticker": "EPG",
       "symbol": "EPG.BK",
       "last": 5.28,
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -150,8 +152,8 @@
     {
       "ticker": "S",
       "symbol": "S.BK",
-      "last": 0.5,
-      "date": "2026-12-11",
+      "last": 0.51,
+      "date": "2026-12-14",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -170,8 +172,8 @@
     {
       "ticker": "CAZ",
       "symbol": "CAZ.BK",
-      "last": 2.06,
-      "date": "2026-12-11",
+      "last": 2.04,
+      "date": "2026-12-14",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -190,8 +192,8 @@
     {
       "ticker": "STPI",
       "symbol": "STPI.BK",
-      "last": 4.18,
-      "date": "2026-12-11",
+      "last": 4.24,
+      "date": "2026-12-14",
       "score": -1.0,
       "tape": -1.0,
       "info": 0.0,
