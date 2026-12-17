@@ -1,37 +1,15 @@
 {
   "meta": {
-    "generated": "2026-12-16 12:32 UTC",
+    "generated": "2026-12-17 12:32 UTC",
     "alert_threshold": 4.0,
     "errors": []
   },
   "results": [
     {
-      "ticker": "PLAT",
-      "symbol": "PLAT.BK",
-      "last": 1.63,
-      "date": "2026-12-15",
-      "score": 3.0,
-      "tape": 3.0,
-      "info": 0.0,
-      "alert": false,
-      "private_channel_flag": true,
-      "ignition": null,
-      "components": {
-        "A1_burst": 1.0,
-        "A4_drift": 1.5,
-        "A5_obv_up": 0.5
-      },
-      "notes": [
-        "burst 56.6x on 2026-11-16",
-        "20d drift +23%, -6% off high",
-        "OBV rising"
-      ]
-    },
-    {
       "ticker": "MGC",
       "symbol": "MGC.BK",
-      "last": 6.42,
-      "date": "2026-12-15",
+      "last": 6.48,
+      "date": "2026-12-17",
       "score": 3.0,
       "tape": 3.0,
       "info": 0.0,
@@ -45,37 +23,15 @@
       },
       "notes": [
         "burst 4.1x on 2026-12-14",
-        "5d vol 1.41x avg20, rising",
+        "5d vol 1.45x avg20, rising",
         "OBV rising"
-      ]
-    },
-    {
-      "ticker": "LTS",
-      "symbol": "LTS.BK",
-      "last": 1.76,
-      "date": "2026-12-15",
-      "score": 2.5,
-      "tape": 2.5,
-      "info": 0.0,
-      "alert": false,
-      "private_channel_flag": false,
-      "ignition": null,
-      "components": {
-        "A1_leak": 2.0,
-        "A2_crescendo": 1.5,
-        "A5_obv_down": -1.0
-      },
-      "notes": [
-        "leak 5.1x on 2026-12-08 (price pinned)",
-        "5d vol 1.98x avg20, rising",
-        "OBV falling (veto-weight)"
       ]
     },
     {
       "ticker": "SALEE",
       "symbol": "SALEE.BK",
-      "last": 0.49,
-      "date": "2026-12-15",
+      "last": 0.48,
+      "date": "2026-12-17",
       "score": 1.5,
       "tape": 1.5,
       "info": 0.0,
@@ -87,15 +43,53 @@
         "A5_obv_up": 0.5
       },
       "notes": [
-        "ATR 3.1% <= 25th pct (3.9%)",
+        "ATR 3.1% <= 25th pct (3.8%)",
         "OBV rising"
+      ]
+    },
+    {
+      "ticker": "EPG",
+      "symbol": "EPG.BK",
+      "last": 5.22,
+      "date": "2026-12-17",
+      "score": 1.0,
+      "tape": 1.0,
+      "info": 0.0,
+      "alert": false,
+      "private_channel_flag": false,
+      "ignition": null,
+      "components": {
+        "A3_squeeze": 1.0
+      },
+      "notes": [
+        "ATR 2.8% <= 25th pct (3.3%)"
+      ]
+    },
+    {
+      "ticker": "LTS",
+      "symbol": "LTS.BK",
+      "last": 1.74,
+      "date": "2026-12-17",
+      "score": 1.0,
+      "tape": 1.0,
+      "info": 0.0,
+      "alert": false,
+      "private_channel_flag": false,
+      "ignition": null,
+      "components": {
+        "A1_leak": 2.0,
+        "A5_obv_down": -1.0
+      },
+      "notes": [
+        "leak 5.1x on 2026-12-08 (price pinned)",
+        "OBV falling (veto-weight)"
       ]
     },
     {
       "ticker": "TPIPP",
       "symbol": "TPIPP.BK",
-      "last": 1.39,
-      "date": "2026-12-15",
+      "last": 1.36,
+      "date": "2026-12-17",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -112,30 +106,10 @@
       ]
     },
     {
-      "ticker": "EPG",
-      "symbol": "EPG.BK",
-      "last": 5.28,
-      "date": "2026-12-15",
-      "score": 0.0,
-      "tape": 0.0,
-      "info": 0.0,
-      "alert": false,
-      "private_channel_flag": false,
-      "ignition": null,
-      "components": {
-        "A3_squeeze": 1.0,
-        "A5_obv_down": -1.0
-      },
-      "notes": [
-        "ATR 2.7% <= 25th pct (3.3%)",
-        "OBV falling (veto-weight)"
-      ]
-    },
-    {
       "ticker": "S",
       "symbol": "S.BK",
-      "last": 0.5,
-      "date": "2026-12-15",
+      "last": 0.51,
+      "date": "2026-12-17",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -152,10 +126,24 @@
       ]
     },
     {
+      "ticker": "PLAT",
+      "symbol": "PLAT.BK",
+      "last": 1.6,
+      "date": "2026-12-17",
+      "score": 0.0,
+      "tape": 0.0,
+      "info": 0.0,
+      "alert": false,
+      "private_channel_flag": false,
+      "ignition": null,
+      "components": {},
+      "notes": []
+    },
+    {
       "ticker": "CAZ",
       "symbol": "CAZ.BK",
-      "last": 2.04,
-      "date": "2026-12-15",
+      "last": 2.06,
+      "date": "2026-12-17",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -167,15 +155,15 @@
         "A5_obv_down": -1.0
       },
       "notes": [
-        "ATR 3.2% <= 25th pct (3.5%)",
+        "ATR 2.9% <= 25th pct (3.5%)",
         "OBV falling (veto-weight)"
       ]
     },
     {
       "ticker": "TPIPL",
       "symbol": "TPIPL.BK",
-      "last": 0.78,
-      "date": "2026-12-15",
+      "last": 0.77,
+      "date": "2026-12-17",
       "score": -1.0,
       "tape": -1.0,
       "info": 0.0,
@@ -193,7 +181,7 @@
       "ticker": "STPI",
       "symbol": "STPI.BK",
       "last": 4.22,
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "score": -1.0,
       "tape": -1.0,
       "info": 0.0,
