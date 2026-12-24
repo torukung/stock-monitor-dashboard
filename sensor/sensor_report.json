@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-23 12:34 UTC",
+    "generated": "2026-12-24 12:33 UTC",
     "alert_threshold": 4.0,
     "errors": []
   },
@@ -9,22 +9,22 @@
       "ticker": "SALEE",
       "symbol": "SALEE.BK",
       "last": 0.52,
-      "date": "2026-12-23",
-      "score": 4.0,
-      "tape": 4.0,
+      "date": "2026-12-24",
+      "score": 5.0,
+      "tape": 5.0,
       "info": 0.0,
       "alert": true,
       "private_channel_flag": true,
-      "ignition": "+6.1% on 9.0x vol TODAY",
+      "ignition": null,
       "components": {
-        "A1_burst": 1.0,
+        "A1_leak": 2.0,
         "A2_crescendo": 1.5,
         "A3_squeeze": 1.0,
         "A5_obv_up": 0.5
       },
       "notes": [
-        "burst 15.4x on 2026-12-23",
-        "5d vol 2.08x avg20, rising",
+        "leak 3.2x on 2026-12-24 (price pinned)",
+        "5d vol 2.27x avg20, rising",
         "ATR 3.0% <= 25th pct (3.8%)",
         "OBV rising"
       ]
@@ -33,7 +33,7 @@
       "ticker": "LTS",
       "symbol": "LTS.BK",
       "last": 1.74,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "score": 2.5,
       "tape": 2.5,
       "info": 0.0,
@@ -52,8 +52,8 @@
     {
       "ticker": "MGC",
       "symbol": "MGC.BK",
-      "last": 6.3,
-      "date": "2026-12-23",
+      "last": 6.32,
+      "date": "2026-12-24",
       "score": 2.5,
       "tape": 2.5,
       "info": 0.0,
@@ -67,7 +67,7 @@
       },
       "notes": [
         "burst 4.1x on 2026-12-14",
-        "ATR 3.5% <= 25th pct (4.2%)",
+        "ATR 3.1% <= 25th pct (4.2%)",
         "OBV rising"
       ]
     },
@@ -75,7 +75,7 @@
       "ticker": "S",
       "symbol": "S.BK",
       "last": 0.5,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "score": 1.5,
       "tape": 1.5,
       "info": 0.0,
@@ -89,33 +89,15 @@
       },
       "notes": [
         "burst 7.3x on 2026-12-22",
-        "5d vol 1.40x avg20, rising",
+        "5d vol 1.48x avg20, rising",
         "OBV falling (veto-weight)"
-      ]
-    },
-    {
-      "ticker": "TPIPL",
-      "symbol": "TPIPL.BK",
-      "last": 0.77,
-      "date": "2026-12-23",
-      "score": 1.0,
-      "tape": 1.0,
-      "info": 0.0,
-      "alert": false,
-      "private_channel_flag": false,
-      "ignition": null,
-      "components": {
-        "A3_squeeze": 1.0
-      },
-      "notes": [
-        "ATR 2.4% <= 25th pct (2.9%)"
       ]
     },
     {
       "ticker": "TPIPP",
       "symbol": "TPIPP.BK",
-      "last": 1.38,
-      "date": "2026-12-23",
+      "last": 1.4,
+      "date": "2026-12-24",
       "score": 1.0,
       "tape": 1.0,
       "info": 0.0,
@@ -130,10 +112,10 @@
       ]
     },
     {
-      "ticker": "EPG",
-      "symbol": "EPG.BK",
-      "last": 5.16,
-      "date": "2026-12-23",
+      "ticker": "STPI",
+      "symbol": "STPI.BK",
+      "last": 4.28,
+      "date": "2026-12-24",
       "score": 1.0,
       "tape": 1.0,
       "info": 0.0,
@@ -144,14 +126,32 @@
         "A3_squeeze": 1.0
       },
       "notes": [
-        "ATR 2.3% <= 25th pct (3.3%)"
+        "ATR 3.5% <= 25th pct (3.7%)"
+      ]
+    },
+    {
+      "ticker": "EPG",
+      "symbol": "EPG.BK",
+      "last": 5.18,
+      "date": "2026-12-24",
+      "score": 1.0,
+      "tape": 1.0,
+      "info": 0.0,
+      "alert": false,
+      "private_channel_flag": false,
+      "ignition": null,
+      "components": {
+        "A3_squeeze": 1.0
+      },
+      "notes": [
+        "ATR 2.0% <= 25th pct (3.3%)"
       ]
     },
     {
       "ticker": "PLAT",
       "symbol": "PLAT.BK",
-      "last": 1.59,
-      "date": "2026-12-23",
+      "last": 1.61,
+      "date": "2026-12-24",
       "score": 0.5,
       "tape": 0.5,
       "info": 0.0,
@@ -166,10 +166,10 @@
       ]
     },
     {
-      "ticker": "STPI",
-      "symbol": "STPI.BK",
-      "last": 4.28,
-      "date": "2026-12-23",
+      "ticker": "TPIPL",
+      "symbol": "TPIPL.BK",
+      "last": 0.76,
+      "date": "2026-12-24",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -181,7 +181,7 @@
         "A5_obv_down": -1.0
       },
       "notes": [
-        "ATR 3.6% <= 25th pct (3.8%)",
+        "ATR 2.3% <= 25th pct (2.9%)",
         "OBV falling (veto-weight)"
       ]
     },
@@ -189,7 +189,7 @@
       "ticker": "CAZ",
       "symbol": "CAZ.BK",
       "last": 2.04,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "score": 0.0,
       "tape": 0.0,
       "info": 0.0,
@@ -201,7 +201,7 @@
         "A5_obv_down": -1.0
       },
       "notes": [
-        "ATR 2.2% <= 25th pct (3.5%)",
+        "ATR 2.5% <= 25th pct (3.5%)",
         "OBV falling (veto-weight)"
       ]
     }
