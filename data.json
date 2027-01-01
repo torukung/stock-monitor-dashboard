@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "STOCK Monitor \u2014 Daily",
-    "generated": "2026-12-31 13:09 UTC",
+    "generated": "2027-01-01 13:09 UTC",
     "note": "Absolute price targets. Upside computed live vs latest close. NOT financial advice.",
     "errors": []
   },
@@ -24,7 +24,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-05-15",
       "condition_since_fmt": "15-May-26",
-      "days_on_condition": 230,
+      "days_on_condition": 231,
       "last": 24.7,
       "spark": [
         33.5,
@@ -139,7 +139,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-05-15",
       "condition_since_fmt": "15-May-26",
-      "days_on_condition": 230,
+      "days_on_condition": 231,
       "last": 4.5,
       "spark": [
         4.82,
@@ -254,7 +254,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-06-06",
       "condition_since_fmt": "06-Jun-26",
-      "days_on_condition": 208,
+      "days_on_condition": 209,
       "last": 14.85,
       "spark": [
         19.2,
@@ -369,7 +369,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-07-18",
       "condition_since_fmt": "18-Jul-26",
-      "days_on_condition": 166,
+      "days_on_condition": 167,
       "last": 17.1,
       "spark": [
         18.1,
@@ -484,7 +484,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-07-18",
       "condition_since_fmt": "18-Jul-26",
-      "days_on_condition": 166,
+      "days_on_condition": 167,
       "last": 59.75,
       "spark": [
         62.25,
@@ -599,7 +599,7 @@
       "entry_date_fmt": "05-Jul-26",
       "condition_since": "2026-07-05",
       "condition_since_fmt": "05-Jul-26",
-      "days_on_condition": 179,
+      "days_on_condition": 180,
       "last": 343.0,
       "spark": [
         347.0,
@@ -714,7 +714,7 @@
       "entry_date_fmt": "05-Jul-26",
       "condition_since": "2026-07-05",
       "condition_since_fmt": "05-Jul-26",
-      "days_on_condition": 179,
+      "days_on_condition": 180,
       "last": 20.55,
       "spark": [
         20.2,
@@ -829,7 +829,7 @@
       "entry_date_fmt": "05-Jul-26",
       "condition_since": "2026-07-05",
       "condition_since_fmt": "05-Jul-26",
-      "days_on_condition": 179,
+      "days_on_condition": 180,
       "last": 255.0,
       "spark": [
         255.0,
@@ -944,7 +944,7 @@
       "entry_date_fmt": "11-Jul-26",
       "condition_since": "2026-07-11",
       "condition_since_fmt": "11-Jul-26",
-      "days_on_condition": 173,
+      "days_on_condition": 174,
       "last": 193.5,
       "spark": [
         195.0,
@@ -1059,7 +1059,7 @@
       "entry_date_fmt": "18-Jul-26",
       "condition_since": "2026-07-18",
       "condition_since_fmt": "18-Jul-26",
-      "days_on_condition": 166,
+      "days_on_condition": 167,
       "last": 44.5,
       "spark": [
         45.0,
@@ -1174,7 +1174,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-05-15",
       "condition_since_fmt": "15-May-26",
-      "days_on_condition": 230,
+      "days_on_condition": 231,
       "last": 9.4,
       "spark": [
         10.92,
@@ -1289,7 +1289,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-07-18",
       "condition_since_fmt": "18-Jul-26",
-      "days_on_condition": 166,
+      "days_on_condition": 167,
       "last": 42.6,
       "spark": [
         61.05,
@@ -1404,7 +1404,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-07-18",
       "condition_since_fmt": "18-Jul-26",
-      "days_on_condition": 166,
+      "days_on_condition": 167,
       "last": 837.7,
       "spark": [
         1091.48,
@@ -1519,7 +1519,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-07-18",
       "condition_since_fmt": "18-Jul-26",
-      "days_on_condition": 166,
+      "days_on_condition": 167,
       "last": 81.05,
       "spark": [
         106.2,
@@ -1634,7 +1634,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-07-18",
       "condition_since_fmt": "18-Jul-26",
-      "days_on_condition": 166,
+      "days_on_condition": 167,
       "last": 2.04,
       "spark": [
         2.11,
@@ -1749,7 +1749,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-15",
       "condition_since_fmt": "15-Jun-26",
-      "days_on_condition": 199,
+      "days_on_condition": 200,
       "last": 6.51,
       "spark": [
         5.79,
@@ -1864,7 +1864,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-27",
       "condition_since_fmt": "27-Jun-26",
-      "days_on_condition": 187,
+      "days_on_condition": 188,
       "last": 350.6,
       "spark": [
         432.0,
@@ -1979,7 +1979,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-07-05",
       "condition_since_fmt": "05-Jul-26",
-      "days_on_condition": 179,
+      "days_on_condition": 180,
       "last": 157.5,
       "spark": [
         156.0,
@@ -2094,7 +2094,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-20",
       "condition_since_fmt": "20-Jun-26",
-      "days_on_condition": 194,
+      "days_on_condition": 195,
       "last": 80.3,
       "spark": [
         79.35,
@@ -2209,7 +2209,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-08",
       "condition_since_fmt": "08-Jun-26",
-      "days_on_condition": 206,
+      "days_on_condition": 207,
       "last": 145.0,
       "spark": [
         148.0,
@@ -2289,7 +2289,7 @@
       "ema50": 145.7,
       "trend_up": false,
       "hi_52w": 166.5,
-      "lo_52w": 105.0,
+      "lo_52w": 105.5,
       "range_pos": 65.0,
       "pct_vs_entry": null,
       "dist_to_stop": null,
@@ -2324,7 +2324,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-08",
       "condition_since_fmt": "08-Jun-26",
-      "days_on_condition": 206,
+      "days_on_condition": 207,
       "last": 22.24,
       "spark": [
         23.7,
@@ -2439,7 +2439,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-08",
       "condition_since_fmt": "08-Jun-26",
-      "days_on_condition": 206,
+      "days_on_condition": 207,
       "last": 10.1,
       "spark": [
         8.62,
@@ -2554,7 +2554,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-08",
       "condition_since_fmt": "08-Jun-26",
-      "days_on_condition": 206,
+      "days_on_condition": 207,
       "last": 1.44,
       "spark": [
         1.46,
@@ -2669,7 +2669,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-08",
       "condition_since_fmt": "08-Jun-26",
-      "days_on_condition": 206,
+      "days_on_condition": 207,
       "last": 1.07,
       "spark": [
         1.14,
@@ -2784,7 +2784,7 @@
       "entry_date_fmt": "14-May-26",
       "condition_since": "2026-07-11",
       "condition_since_fmt": "11-Jul-26",
-      "days_on_condition": 173,
+      "days_on_condition": 174,
       "last": 36.47,
       "spark": [
         37.06,
@@ -2899,7 +2899,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-07-11",
       "condition_since_fmt": "11-Jul-26",
-      "days_on_condition": 173,
+      "days_on_condition": 174,
       "last": 312.0,
       "spark": [
         482.2,
@@ -3014,7 +3014,7 @@
       "entry_date_fmt": null,
       "condition_since": "2026-06-08",
       "condition_since_fmt": "08-Jun-26",
-      "days_on_condition": 206,
+      "days_on_condition": 207,
       "last": 15.35,
       "spark": [
         16.0,
@@ -3129,7 +3129,7 @@
       "entry_date_fmt": "15-May-26",
       "condition_since": "2026-06-20",
       "condition_since_fmt": "20-Jun-26",
-      "days_on_condition": 194,
+      "days_on_condition": 195,
       "last": 4.61,
       "spark": [
         5.13,
